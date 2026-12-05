@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-11-25",
+  "last_success": "2026-12-05",
   "report": {
     "exports": {
       "columns_used": {
@@ -41,6 +41,7 @@
         "status",
         "Update"
       ],
+      "key_labels": {},
       "lines_read": 34203503,
       "periods": [
         "1988-01",
@@ -139,6 +140,7 @@
         "country_name": "Country_txt",
         "flow": "Traffic_direction",
         "key": "Control_code",
+        "key_name": "Control_code_txt",
         "kg": "Quantity_kg",
         "month": "month",
         "tariff": "Tariffnumber8",
@@ -167,6 +169,12 @@
         "status",
         "Update"
       ],
+      "key_labels": {
+        "911": "mined gold (according to the \\Explanatory notes\\\")\"",
+        "912": "at least 99.5% of gold, for refining or other processing",
+        "913": "at least 99.5% of gold, for other uses",
+        "914": "less than 99.5% of gold"
+      },
       "lines_read": 7149,
       "periods": [
         "2021-01",
@@ -280,6 +288,7 @@
         "status",
         "Update"
       ],
+      "key_labels": {},
       "lines_read": 29301140,
       "periods": [
         "1988-01",
