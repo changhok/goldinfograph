@@ -44,10 +44,10 @@
     ]
   },
   "swiss": {
-    "last_run": "2026-12-05T02:34:34Z",
+    "last_run": "2026-12-19T22:24:20Z",
     "last_success": "2026-12-05T02:34:34Z",
-    "message": "3개 파일 갱신 (imports 1988-01~2026-10, exports 1988-01~2026-10, gold_import_keys 2021-01~2026-10)",
-    "ok": true,
+    "message": "0개 파일 성공, 문제: imports: RuntimeError: 모든 주소에서 내려받기에 실패했습니다: https://ocean.bazg.admin.ch/open-data-reports/TN8_IMP_en/TN8_IMP_en.zip → HTTP 403 | https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_en/TN8_IMP_en.zip → HTTP 403 | https://ocean.bazg.admin.ch/open-data-reports/TN8_IMP_en/TN8_IMP_en.csv → HTTP 403 | https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_IMP_en/TN8_IMP_en.csv → HTTP 403 / exports: RuntimeError: 모든 주소에서 내려받기에 실패했습니다: https://ocean.bazg.admin.ch/open-data-reports/TN8_EXP_en/TN8_EXP_en.zip → HTTP 403 | https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_en/TN8_EXP_en.zip → HTTP 403 | https://ocean.bazg.admin.ch/open-data-reports/TN8_EXP_en/TN8_EXP_en.csv → HTTP 403 | https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_EXP_en/TN8_EXP_en.csv → HTTP 403 / gold_import_keys: RuntimeError: 모든 주소에서 내려받기에 실패했습니다: https://ocean.bazg.admin.ch/open-data-reports/TN8_controlCode_Gold_IMP_en_v1/TN8_controlCode_Gold_IMP_en_v1.csv → HTTP 403 | https://ocean.nivel.bazg.admin.ch/open-data-reports/TN8_controlCode_Gold_IMP_en_v1/TN8_controlCode_Gold_IMP_en_v1.csv → HTTP 403",
+    "ok": false,
     "report": {
       "exports": {
         "columns_used": {
